@@ -87,5 +87,4 @@ To increase the mouse size, as this may be very small, there are two methods (on
 
 [MINTY (BEATBLOCK)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-minty)
 
-I also don't normally do this, but if you feel like donating, I have a Ko-Fi!
-https://ko-fi.com/heroofyore
+I also accept commissions for new cursors here! https://vgen.co/HeroOfYore
