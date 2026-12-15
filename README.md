@@ -73,6 +73,16 @@ To increase the mouse size, as this may be very small, there are two methods (on
  
 [TREBLE (FEM)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-treble-fem)
 
+[CLEF (SIBLINGS)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-clef-siblings)
+
+[CLEF (ROMANCE)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-clef-romance)
+
+[EVE (+GRACE)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-eve-grace)
+
+[EVE (+QUAVER)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-eve-quaver)
+
+[EVE (+REST)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-eve-rest)
+
 
 ## OTHER:
 [SOPPO (GFL)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-soppo)
@@ -86,5 +96,7 @@ To increase the mouse size, as this may be very small, there are two methods (on
 [MADELINE (CELESTE)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-madeline) 
 
 [MINTY (BEATBLOCK)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-minty)
+
+[KUROMI (SANRIO)](https://github.com/HeroOfYore/Yore-Cursorpacks/releases/tag/v1.0.0-kuromi)
 
 I also accept commissions for new cursors here! https://vgen.co/HeroOfYore
